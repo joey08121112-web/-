@@ -1,0 +1,7 @@
+{
+  "name": "JARVIS Holographic Interface",
+  "description": "A futuristic Iron Man inspired HUD interface featuring a 3D holographic earth and gesture-controlled interactions using MediaPipe and Three.js.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
